@@ -31,6 +31,7 @@ ShowToc: false
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) — AI 网站克隆器
 - [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) — Unity AI 编程指挥官
 - [meta/astryx](https://github.com/meta/astryx) — Meta 面向 Agent 的开源设计系统
+- [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — 编码助手设计到代码技能库
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — AI 设计审美系统
 - [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) — 让 AI 写现代网页的 agent skill
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark) — AI 前端审美引擎
@@ -170,6 +171,7 @@ ShowToc: false
 - [QuantumNous/new-api](https://github.com/QuantumNous/new-api) — 全网大模型统一网关
 - [andrewyng/aisuite](https://github.com/andrewyng/aisuite) — 吴恩达 AI 模型切换库
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) — 免费 AI 模型统一网关
+- [maximhq/bifrost](https://github.com/maximhq/bifrost) — 高性能 AI 网关（多供应商统一 + 成本治理）
 - [BerriAI/litellm](https://github.com/BerriAI/litellm) — 企业 AI 网关
 - [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) — API 省钱方案
 - [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) — 大模型省显存训练库
