@@ -12,7 +12,7 @@ AI 编程助手这两年已经成了很多开发者的标配，Claude Code、Cur
 
 cc-connect 要解决的，就是这个「远程指挥」的问题。
 
-**项目地址：**https://github.com/chenhg5/cc-connect
+**项目地址：** https://github.com/chenhg5/cc-connect
 
 它做的事情很直接：把跑在你本地机器上的 AI 编程助手，桥接到你本来就在用的聊天软件里。飞书、钉钉、Slack、Telegram、Discord、企业微信、LINE，甚至个人微信，一共 13 个平台，大部分都不需要公网 IP。也就是说，你在手机上发一条消息，本地那个 Claude Code 就真的开始干活了——改代码、查问题、跑命令、做自动化任务，结果再以聊天消息的形式回给你。
 

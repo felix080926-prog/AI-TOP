@@ -19,7 +19,7 @@ cover:
 
 过去一年 AI 写作工具不少，但大多停在单点——扩写、翻译、改语法。真正的痛点在后面：文献要一篇篇翻，实验数据要一张张画图，LaTeX 排版要一点点调，最后成稿还得反复打磨。这些活零碎、耗时，又偏偏决定论文能不能投出去。PaperOrchestra 赌的就是这一段。
 
-**项目地址：**https://github.com/google-research/paper-orchestra
+**项目地址：** https://github.com/google-research/paper-orchestra
 
 它的做法是把「写论文」拆成五个专门分工，像一个小团队：
 

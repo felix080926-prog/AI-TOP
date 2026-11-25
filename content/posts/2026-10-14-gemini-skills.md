@@ -16,7 +16,7 @@ cover:
 
 开发者这一侧，Google 给出的答案是一个 GitHub 仓库：google-gemini/gemini-skills，专门给 Gemini API、SDK 和模型/agent 交互准备的官方技能库。
 
-**项目地址：**https://github.com/google-gemini/gemini-skills
+**项目地址：** https://github.com/google-gemini/gemini-skills
 
 仓库现在收着三个技能。核心是 gemini-api-dev，覆盖用 Gemini API（Interactions API）搭应用的全流程：文本生成、多轮对话、流式输出、function calling、结构化输出、图像生成，还有托管 agent 和 Deep Research，Python 与 TypeScript 两套 SDK 都带了示例。gemini-live-api-dev 管实时双向流式场景，WebSocket 音视频、语音活动检测、会话管理这些。gemini-omni-flash-api 则针对视频生成，围绕 Gemini Omni 1.1 Flash 做视频编辑和首尾帧过渡。
 

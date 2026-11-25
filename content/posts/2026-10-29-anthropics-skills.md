@@ -15,7 +15,7 @@ AI Agent 几乎人人都在用了，但有个问题一直没解决：怎么让�
 
 Anthropic 给出的答案是 Agent Skills：把「怎么做一件事」打包成一个文件夹，Agent 按需加载。anthropics/skills 就是这套标准的官方参考实现，目前在 GitHub 上已经有 18.4 万 Star。
 
-**项目地址：**https://github.com/anthropics/skills
+**项目地址：** https://github.com/anthropics/skills
 
 ## 一个文件夹就是一项技能
 

@@ -14,7 +14,7 @@ Google 的 NotebookLM（今年 7 月已经改名叫 Gemini Notebook）是个很�
 
 notebooklm-py 干的就是这件事：用 Python 把 NotebookLM 的能力全部程序化，包括网页版里藏着、压根不开放给普通用户的那些功能。
 
-**项目地址：**https://github.com/teng-lin/notebooklm-py
+**项目地址：** https://github.com/teng-lin/notebooklm-py
 
 ![notebooklm-py 项目 Logo](https://raw.githubusercontent.com/teng-lin/notebooklm-py/main/notebooklm-py.png)
 

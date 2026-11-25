@@ -17,7 +17,7 @@ cover:
 
 这件事不是临时起意。10 月 21 日英伟达把它放进新发布的 Agent Knowledge Foundation，和 Nemotron Retriever、OpenShell 这些组件摆在一起——检索负责找到证据，本体负责解释证据是什么意思，运行时负责管住 Agent 的手脚，各管一段。语义层这个方向最近也确实在升温，社区里已经有人拿它和 Wren AI 这类开源语义层做对比了。
 
-**项目地址：**https://github.com/NVIDIA/auto-ontology
+**项目地址：** https://github.com/NVIDIA/auto-ontology
 
 ![Auto Ontology 整体架构：摄取服务从源数据库构建本体，后端用文本转 SQL 回答 Agent 提问](https://raw.githubusercontent.com/NVIDIA/auto-ontology/main/docs/assets/arch.png)
 

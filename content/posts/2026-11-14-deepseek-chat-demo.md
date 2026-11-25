@@ -17,7 +17,7 @@ cover:
 
 为了让效果看得见，DeepSeek 顺手把自家 App 的前端也开源了，就是这份 Demo：deepseek-ai/chat-demo。
 
-**项目地址：**https://github.com/deepseek-ai/chat-demo
+**项目地址：** https://github.com/deepseek-ai/chat-demo
 
 它是一份纯静态的聊天前端，不需要应用后端，浏览器直接请求配置好的 API 服务，功能基本照着 DeepSeek App 来。多会话、自动标题、重命名删除，支持编辑提问、重新生成、切换消息分支；流式回答、深度思考、智能搜索、链接阅读都带来源引用；附件能上传、粘贴、拖拽，语音输入和回复朗读也在；Markdown、代码高亮、KaTeX 公式、Mermaid 图表一应俱全。界面有中英文和深浅主题，还能把从 DeepSeek 网页端导出的历史对话直接导进来接着聊。
 

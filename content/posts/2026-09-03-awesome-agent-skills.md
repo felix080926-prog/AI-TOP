@@ -15,7 +15,7 @@ cover:
 
 这个仓库叫 awesome-agent-skills，干的事一句话就能说清：把全球官方团队和社区发布的 Agent 技能攒成一个清单，供你挑。目前 1497 个，还在每天涨。
 
-**项目地址：**https://github.com/VoltAgent/awesome-agent-skills
+**项目地址：** https://github.com/VoltAgent/awesome-agent-skills
 
 ![VoltAgent/awesome-agent-skills 项目主页](https://github.com/user-attachments/assets/a890e563-e999-4b1f-8ce1-20399b0574f8)
 

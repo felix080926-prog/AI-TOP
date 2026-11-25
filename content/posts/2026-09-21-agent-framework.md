@@ -13,7 +13,7 @@ AI Agent 越来越多，但真正能跑在生产环境里的不多。大多数�
 
 这个项目就是 Microsoft Agent Framework（MAF），一个用 Python 和 .NET 双语言构建多智能体系统的开源框架，定位很明确：把 agent 从原型推到生产。
 
-**项目地址：**https://github.com/microsoft/agent-framework
+**项目地址：** https://github.com/microsoft/agent-framework
 
 ![Microsoft Agent Framework 官方横幅](https://raw.githubusercontent.com/microsoft/agent-framework/HEAD/docs/assets/readme-banner.png)
 

@@ -92,7 +92,7 @@ touch ~/.claude/.i-have-adhd-always
 
 ## 04 ｜“治疗”原理：来自心理学，用于 AI
 
-这套规则并非凭空捏造，而是参考了 J. Russell Ramsay 和 Anthony L. Rostain 合著的**《The Adult ADHD Tool Kit》**（成人 ADHD 工具包）。
+这套规则并非凭空捏造，而是参考了 J. Russell Ramsay 和 Anthony L. Rostain 合著的 **《The Adult ADHD Tool Kit》**（成人 ADHD 工具包）。
 
 作者把针对 ADHD 患者的沟通策略——**减少认知负荷、提供清晰步骤、降低启动门槛、给予即时反馈**——完整移植到了 AI 助手的输出逻辑上。
 

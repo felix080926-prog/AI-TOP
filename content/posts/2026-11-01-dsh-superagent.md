@@ -23,7 +23,7 @@ cover:
 
 dsh-superagent 换了一种组织方式。它盯住一个 GitHub 仓库（可选再接一个飞书群），被允许的人在 issue 或评论里 @ 它，它就开一个工作项（Ticket），在自己的 agent session 和独立目录里干活，干完回到原对话里回复——通常是一个 Pull Request。它只在被明确要求、或者团队写好的规则允许时才动手，也只在有人需要行动时说话。README 把这条原则写得很直白：尽可能少占用人的注意力，尽可能多交付价值。
 
-**项目地址：**https://github.com/deepseek-ai/dsh-superagent-prototype
+**项目地址：** https://github.com/deepseek-ai/dsh-superagent-prototype
 
 ## 五个模块撑起来的架构
 

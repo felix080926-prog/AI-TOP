@@ -12,7 +12,7 @@ cover:
 
 GitHub 上有个项目想正面解决这个问题——BMad Method，它把敏捷开发的方法论搬到了 AI 编程上，让 AI 从"自动补全"升级成"有流程的协作"。项目已经攒了 5.3 万多 Star，今天一天又涨了 739 个。
 
-**项目地址：**https://github.com/bmad-code-org/BMAD-METHOD
+**项目地址：** https://github.com/bmad-code-org/BMAD-METHOD
 
 BMad 的思路很朴素：把"想清楚再动手"这件事，用一组命名命令固化下来，装进 Claude Code、Cursor 这类 AI 编程工具。这些命令分成两类——一类帮你思考，比如把模糊的想法探索清楚、把方案拿来反驳几轮、把结论白纸黑字写下来；另一类帮你动手，给 `bmad-build` 一句改动要求，它就写代码、自查、再把改了什么摊开给你看。你可以在任何阶段只用其中一类，小改动直接进 build，大项目则多花点规划功夫。
 

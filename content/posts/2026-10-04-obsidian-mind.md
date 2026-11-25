@@ -12,7 +12,7 @@ AI 编程助手的问题，不是不够聪明，是太健忘。Claude Code、Cod
 
 obsidian-mind 干的，就是给这些 AI 助手装一个能跨会话、跨机器存活的"大脑"。它不是新模型，也不是花哨的框架，而是一套做好的 Obsidian 笔记库模板——当成 AI 助手的长期记忆层来用：所有关于目标、项目、决策、人员的信息都存在 Markdown 笔记里，由 AI 自己维护索引和链接，一次会话聊完，下次接着用。
 
-**项目地址：**https://github.com/breferrari/obsidian-mind
+**项目地址：** https://github.com/breferrari/obsidian-mind
 
 ![Obsidian Mind 的 standup 与 dump 命令演示](https://raw.githubusercontent.com/breferrari/obsidian-mind/HEAD/obsidian-mind-demo.gif)
 

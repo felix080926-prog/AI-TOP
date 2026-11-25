@@ -15,7 +15,7 @@ cover:
 
 它做的事特别简单：把 34 家免费 LLM 提供商的 635 个模型端点，全塞进一个 OpenAI 兼容的 /v1 接口里。你代码里的 base_url 改一行，就能随便切到不同模型，不用挨个配 key、写胶水代码。
 
-**项目地址：**https://github.com/tashfeenahmed/freellmapi
+**项目地址：** https://github.com/tashfeenahmed/freellmapi
 
 ![FreeLLMAPI 控制台主界面](https://raw.githubusercontent.com/tashfeenahmed/freellmapi/HEAD/repo-assets/github-hero.png)
 

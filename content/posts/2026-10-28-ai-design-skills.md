@@ -21,7 +21,7 @@ cover:
 
 ![GitHub 官方仓库卡片：elayadesign/ai-design-skills](https://opengraph.githubassets.com/1/elayadesign/ai-design-skills)
 
-**项目地址：**https://github.com/elayadesign/ai-design-skills
+**项目地址：** https://github.com/elayadesign/ai-design-skills
 
 ## 它到底写了什么
 

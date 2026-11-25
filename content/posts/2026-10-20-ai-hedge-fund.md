@@ -13,7 +13,7 @@ AI 落地到金融，市面上吵得最响的往往最虚。真想把「让 AI �
 
 virattt/ai-hedge-fund 就是冲这个来的。它把一支对冲基金团队拆成一群分工明确的 AI 角色——有看基本面的、看技术面的、看市场情绪的，有负责估值和风控的，最后汇到一个组合经理手里，形成一轮完整的投资决策。这套东西不追求「一键暴富」，追求的是把决策过程拆得能看懂、能复现。
 
-**项目地址：**https://github.com/virattt/ai-hedge-fund
+**项目地址：** https://github.com/virattt/ai-hedge-fund
 
 ![ai-hedge-fund 交互式终端界面](https://github.com/user-attachments/assets/e3985623-c226-4c1a-a587-e03fb4eca31e)
 

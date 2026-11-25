@@ -21,7 +21,7 @@ cover:
 
 它给 Paperless-ngx 做 AI 扩展。文档扫进来之后，它读内容，自动填标题、标签、往来人、文档类型、日期和自定义字段；再进一步，可以对着整个档案库用自然语言提问，答案标注引用来源。模型覆盖 OpenAI、Anthropic、Azure 和任意 OpenAI 兼容接口，Ollama 可做到全本地。
 
-**项目地址：**https://github.com/clusterzx/paperless-ai
+**项目地址：** https://github.com/clusterzx/paperless-ai
 
 ## 4.0 改了什么
 

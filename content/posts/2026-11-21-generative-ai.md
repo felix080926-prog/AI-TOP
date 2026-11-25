@@ -19,7 +19,7 @@ cover:
 
 GoogleCloudPlatform/generative-ai 就是 Google 官方维护的生成式 AI 示例仓库。Neon 发布当天（11 月 18 日），仓库里就多了一个 intro_gemini_4_neon.ipynb，现在 README 顶部挂的第一条就是它。仓库本身攒了 1.8 万 Star，今天一天又涨了 610。
 
-**项目地址：**https://github.com/GoogleCloudPlatform/generative-ai
+**项目地址：** https://github.com/GoogleCloudPlatform/generative-ai
 
 ![仓库里的 Gemini 模型示例入口](https://storage.googleapis.com/github-repo/GeminiModels.png)
 

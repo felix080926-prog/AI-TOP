@@ -13,7 +13,7 @@ AI 应用做得越多越会发现一个尴尬的事：模型能力一直在涨�
 
 Meilisearch 是另一种思路：全文搜索、语义搜索、混合搜索做进同一个引擎，对外只暴露一个 RESTful API。Rust 写的单二进制，MIT 协议开源，目前在 GitHub 上有 5.97 万 Star，今天一天涨了 566 个。
 
-**项目地址：**https://github.com/meilisearch/meilisearch
+**项目地址：** https://github.com/meilisearch/meilisearch
 
 ![官方演示：用混合搜索找附近上映的电影](https://raw.githubusercontent.com/meilisearch/meilisearch/HEAD/assets/demo-light.gif)
 

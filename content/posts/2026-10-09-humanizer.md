@@ -12,7 +12,7 @@ AI 生成的东西越来越多，但"一眼 AI"的文字也越来越多：动不
 
 GitHub 上的 blader/humanizer 专门解决这件事。它是一个纯 Markdown 写的 Agent 技能，本身不是程序，而是一套规则：把 AI 生成的文字改写成像人写的，同时不改变原意、不凭空加料。Claude Code、Codex 这些支持 skill 的 Agent 都能直接挂上它。
 
-**项目地址：**https://github.com/blader/humanizer
+**项目地址：** https://github.com/blader/humanizer
 
 它的判断标准来自维基百科的《Signs of AI writing》——就是维基编辑们用来揪 AI 生成文本的那份指南。项目把它整理成 26 条可检测的模式，按"机器腔的明显程度"排好序，再配一套"识别 → 改写 → 审计 → 再改写"的流程。
 

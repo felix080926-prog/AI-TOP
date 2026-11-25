@@ -16,7 +16,7 @@ cover:
 
 英伟达给的答案分两层，其中开源的那一层，就是 GitHub 上的 OpenShell。
 
-**项目地址：**https://github.com/NVIDIA/OpenShell
+**项目地址：** https://github.com/NVIDIA/OpenShell
 
 ![OpenShell 官方横幅](https://raw.githubusercontent.com/NVIDIA/OpenShell/main/docs/brand/assets/openshell-banner-light.png)
 

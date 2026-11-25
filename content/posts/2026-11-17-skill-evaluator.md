@@ -29,7 +29,7 @@ SkillEvaluator 是 NVIDIA Verified Skills 流程里的一环，思路很直接�
 
 真正有意思的是第三层：把技能放进沙箱，让 Claude Code、Codex 这类真实 agent 在同样的任务上跑两遍——一遍装技能，一遍不装，只留技能这一个变量，再由独立裁判按安全、正确性、可发现性、有效性、效率五个维度打分。两次的差值就是 Skill Lift，也就是「这个技能到底有没有用」的那个数。
 
-**项目地址：**https://github.com/NVIDIA/SkillEvaluator
+**项目地址：** https://github.com/NVIDIA/SkillEvaluator
 
 NVIDIA 自己已经用它评估了 30 多个产品线、300 多个技能，正确性维度的平均提升有 41 分，有效性 39 分。也顺手暴露了反例：有个 Jetson 技能把 token 用量砍掉近 77%，另一个安装类技能反而让 token 涨了 120%。
 

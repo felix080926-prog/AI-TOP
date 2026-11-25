@@ -15,7 +15,7 @@ cover:
 
 它的思路特别简单：提前把你的代码库建成一张知识图谱，每个符号、每次调用、每条依赖关系都预先梳理好。等 AI 要干活的时候，不用再一个文件一个文件地翻，直接问一句，它就拿到该看的源码、完整的调用链路，甚至这次改动会波及哪些地方。grep 追不上的动态派发，它也能跟出来。
 
-**项目地址：**https://github.com/colbymchenry/codegraph
+**项目地址：** https://github.com/colbymchenry/codegraph
 
 ![CodeGraph 图谱视图](https://raw.githubusercontent.com/colbymchenry/codegraph/main/assets/codegraph-ui-symbol-view.png?v=1)
 

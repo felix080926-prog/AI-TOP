@@ -14,7 +14,7 @@ cover:
 
 SynthID Bio 想回答的就是这个。
 
-**项目地址：**https://github.com/google-deepmind/synthidbio
+**项目地址：** https://github.com/google-deepmind/synthidbio
 
 它的做法分两条线。第一条是序列水印（SynthID Bio-sequence）：在 ProteinMPNN 这类逆折叠模型逐 token 解码时，悄悄调整氨基酸的选择倾向，把一段可检测的信号「烙」进序列里。第二条是结构水印（SynthID Bio-structure）：微调 AlphaFold 3 扩散网络的一小部分，让预测出的 3D 坐标本身就带上签名——不管谁去跑模型，产出都天然可验。
 

@@ -15,7 +15,7 @@ Cloudflare 下场了。这家做 CDN 和安全起家的大厂，这几天在 Git
 
 这个项目就是 cloudflare/security-audit-skill。
 
-**项目地址：**https://github.com/cloudflare/security-audit-skill
+**项目地址：** https://github.com/cloudflare/security-audit-skill
 
 它干的事很直接：把一个编码 Agent 变成一个安全审计员。关键是它不允许 Agent「随便扫一遍、列一堆可能存在风险的条目」就交差，而是强制跑一个六阶段流程——侦查（摸清架构、信任边界和输入面）、按覆盖率驱动狩猎（按攻击类别分派独立的 hunter）、候选验证（每条发现交给一个全新的 verifier 去证伪）、结构化输出（把 confirmed / needs_validation / rejected 写成带 schema 的 findings.json）、独立记录复核（再用一批全新 Agent 核对最终结论）、目标中立报告。
 

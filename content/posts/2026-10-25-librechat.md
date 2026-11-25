@@ -13,7 +13,7 @@ AI 工具用到现在，很多人桌面上常年开着好几个标签页：ChatG
 
 这个问题的解法，是一个叫 LibreChat 的开源项目——它把 Anthropic、OpenAI、Google、AWS、Azure、DeepSeek、Ollama 等主流大模型接进同一个界面，想用哪个点一下就能切。
 
-**项目地址：**https://github.com/LibreChat-AI/LibreChat
+**项目地址：** https://github.com/LibreChat-AI/LibreChat
 
 ![LibreChat 对话界面](https://www.librechat.ai/_next/static/media/demo_light.f6e232d4.png)
 

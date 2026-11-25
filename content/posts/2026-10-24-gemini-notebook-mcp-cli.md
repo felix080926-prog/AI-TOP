@@ -13,7 +13,7 @@ Gemini 笔记（就是原来的 Google NotebookLM）这两年口碑不错：把�
 
 这个项目把这条路打通了：给 Gemini 笔记做了一套命令行工具、一个 MCP 服务器，还有一份给 AI 用的技能包，让笔记内容能真正进自动化流水线。
 
-**项目地址：**https://github.com/jacob-bd/gemini-notebook-mcp-cli
+**项目地址：** https://github.com/jacob-bd/gemini-notebook-mcp-cli
 
 ![Gemini Notebook MCP Header](https://raw.githubusercontent.com/jacob-bd/gemini-notebook-mcp-cli/HEAD/docs/media/header.jpg)
 

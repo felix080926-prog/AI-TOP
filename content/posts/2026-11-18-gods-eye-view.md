@@ -15,7 +15,7 @@ AI 智能体也没能补上这块：它能读文档、能写代码，但对「�
 
 God's Eye View 把这件事做成了一颗能跑的 3D 地球。十几路公开信号叠在上面——航班、军机、船舶、卫星、地震、火点、公共摄像头、天气、海底光缆，一共 19 个图层，其中 17 个不用申请任何密钥。项目由前 Google 地图团队的产品经理 Bilawal Sidhu 开源，MIT 协议，目前 6.5 万 Star。
 
-**项目地址：**https://github.com/bilawalsidhu/gods-eye-view
+**项目地址：** https://github.com/bilawalsidhu/gods-eye-view
 
 ![God's Eye View 官方主视觉：把地球上的公开信号叠进一颗写实的 3D 地球](https://raw.githubusercontent.com/bilawalsidhu/gods-eye-view/HEAD/docs/media/site/hero.webp)
 

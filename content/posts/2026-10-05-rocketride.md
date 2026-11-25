@@ -12,7 +12,7 @@ cover:
 
 RocketRide 就是冲着这个来的。它把自己定义成「开源的 AIDE——AI 开发环境」，核心是一套在 IDE 里可视化搭建、跑在 C++ 内核上的 AI 流水线引擎。你的整个 AI 工作流被拆成一个个节点（模型调用、向量检索、OCR、NER、PII 脱敏……），在 VS Code 的画布上拖拖连连就拼成一条 pipeline，存成一个纯 JSON 的 `.pipe` 文件——可版本管理、可分享、换个机器照样跑。
 
-**项目地址：**https://github.com/rocketride-org/rocketride-server
+**项目地址：** https://github.com/rocketride-org/rocketride-server
 
 ![RocketRide: Open Source AI Pipeline Tool](https://raw.githubusercontent.com/rocketride-org/rocketride-server/HEAD/docs/public/assets/poster.png)
 

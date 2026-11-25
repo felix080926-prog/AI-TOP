@@ -12,7 +12,7 @@ cover:
 
 GitHub 上有个项目从 2019 年就一直在啃这个问题，到今天攒了 4.3 万 Star，单日还在涨 794 颗。它就是微软开源的 DeepSpeed，一个让分布式训练和推理变得简单、高效、省显存的深度学习优化库。
 
-**项目地址：**https://github.com/deepspeedai/DeepSpeed
+**项目地址：** https://github.com/deepspeedai/DeepSpeed
 
 ![DeepSpeed 与 Hugging Face Transformers 集成标识](https://raw.githubusercontent.com/deepspeedai/DeepSpeed/master/docs/assets/images/transformers-light.png)
 

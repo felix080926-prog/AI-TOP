@@ -19,7 +19,7 @@ cover:
 
 问题出在哪？AI 能读写代码、能操作终端、能调用 API，但它读不懂`.docx`、`.xlsx`、`.pptx`这些二进制文件。它没有“手”去操作 Office 文档，也没有“眼睛”去看到渲染后的效果。
 
-今天雷达君要安利的这个开源项目，就是来填补这个空白的。它被称为**“全球首个专为 AI Agent 设计的 Office 套件”**——Word、Excel、PowerPoint 全支持，单二进制文件，无需安装 Office，无需任何依赖，一行命令就能让 AI 拥有完整的 Office 读写编辑能力。
+今天雷达君要安利的这个开源项目，就是来填补这个空白的。它被称为 **“全球首个专为 AI Agent 设计的 Office 套件”**——Word、Excel、PowerPoint 全支持，单二进制文件，无需安装 Office，无需任何依赖，一行命令就能让 AI 拥有完整的 Office 读写编辑能力。
 
 它就是——**OfficeCLI**。
 

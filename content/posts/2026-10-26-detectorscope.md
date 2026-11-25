@@ -15,7 +15,7 @@ cover:
 
 DeepMind 的思路，是让检测器把运算过程摊开。这个项目叫 DetectorScope，做法说穿了不复杂：把检测器内部那套黑箱决策，拆成一个个有名字、可验证的特征。
 
-**项目地址：**https://github.com/google-deepmind/detectorscope
+**项目地址：** https://github.com/google-deepmind/detectorscope
 
 它做的事，是把一个黑箱 AI 检测器改造成"每个预测都是一堆命名特征的和"。具体实现：拿稀疏自编码器（SAE）去解一个 Gemma-2-2B 检测器的残差流，每个特征会被自动配上一句自然语言描述，再对描述做验证打分，最后用一个稀疏线性头在这些特征上做决策。于是预测结果就变成"特征 A 贡献 +0.23、特征 B 贡献 +0.14"这样一条能逐条核对的东西。
 

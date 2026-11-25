@@ -14,7 +14,7 @@ AI Agent 越来越能干，但大多数 agent 的能力边界还停留在"能聊
 
 ![Activepieces](https://github.com/activepieces/activepieces/assets/1812998/76c97441-c285-4480-bc75-30a0c73ed340)
 
-**项目地址：**https://github.com/activepieces/activepieces
+**项目地址：** https://github.com/activepieces/activepieces
 
 真正让它跟普通自动化工具拉开差距的，是它对 AI 的处理方式。Activepieces 的每一个 piece，一旦贡献进仓库，就会自动变成 MCP server，能被 Claude Desktop、Cursor、Windsurf 这类工具里的 LLM 直接调用。官方管这叫"最大的开源 MCP 工具集"，目前已经有 280 多个，而且 60% 是社区贡献的。
 

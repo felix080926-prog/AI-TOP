@@ -12,7 +12,7 @@ AI Agent 越来越多，但真要让它们替人「上网干活」，浏览器�
 
 针对这个痛点，Lightpanda 给出了另一种思路：不从 Chromium 改，也不给 WebKit 打补丁，而是用 Zig 语言从零写了一个全新的无头浏览器，专门服务 AI Agent 和自动化场景。
 
-**项目地址：**https://github.com/lightpanda-io/browser
+**项目地址：** https://github.com/lightpanda-io/browser
 
 ![Lightpanda 1.0 发布公告主图](https://cdn.lightpanda.io/website/assets/images/blog/posts/lightpanda-1.0/lightpanda1.0_large.png)
 

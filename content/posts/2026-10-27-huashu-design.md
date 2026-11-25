@@ -15,7 +15,7 @@ AI 出图这件事现在基本没人怀疑了，但 AI 出的**设计**——网
 
 GitHub 上有个项目就是冲着这件事来的：**huashu-design**（花叔 Design）。它是一套装进 AI Agent 里的设计技能包，在 Claude Code、Cursor、Codex 这类支持 skills 的终端 Agent 里说一句话，就能拿到网页、可点击的 App 原型、能编辑的 PPT、动画 MP4 或者印刷级信息图。目前 2.6 万 Star，MIT 协议，商用也免费。
 
-**项目地址：**https://github.com/alchaincyf/huashu-design
+**项目地址：** https://github.com/alchaincyf/huashu-design
 
 ## 先看六个，再做三个
 

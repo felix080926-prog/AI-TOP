@@ -12,7 +12,7 @@ cover:
 
 有没有可能，把「投简历」这件事本身，也交给一个跑在自己电脑上的 AI Agent？career-ops 就是干这个的。
 
-**项目地址：**https://github.com/career-ops-hq/career-ops
+**项目地址：** https://github.com/career-ops-hq/career-ops
 
 它是一个开源的 AI 求职助手，不挂在网页上，也不装成浏览器插件，而是直接跑在你自己的 AI 编程终端里——Claude Code、Codex、OpenCode、Antigravity 都能接。把岗位链接粘进去，它先按你的简历给这个岗位打分，分数不够直接劝你别投，分数够了再帮你改简历、写求职信，全程在你本地跑，数据不出门。
 

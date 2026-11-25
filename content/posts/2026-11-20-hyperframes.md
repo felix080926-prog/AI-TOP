@@ -13,7 +13,7 @@ cover:
 
 HyperFrames 是 HeyGen 开源的一套 AI 视频框架，换了个思路：不把视频当成品交付，而是当成一份可以继续加工的工程文件。它在 GitHub 上已经攒了 8.7 万 Star，今天一天又涨了 798。
 
-**项目地址：**https://github.com/heygen-com/hyperframes
+**项目地址：** https://github.com/heygen-com/hyperframes
 
 ![HyperFrames Studio：描述一句话，旁边的实时预览就开始出片](https://github.com/user-attachments/assets/f6ff9fae-f33d-4f68-bd54-f3ed4ba6473b)
 

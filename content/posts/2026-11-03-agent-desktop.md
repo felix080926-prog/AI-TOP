@@ -19,7 +19,7 @@ cover:
 
 agent-desktop 换了条路：不截图，直接读操作系统的无障碍树——macOS 走 AX API，Windows 走 UI Automation，Linux 走 AT-SPI。这是屏幕阅读器用了很多年的那套接口，应用自己把按钮、输入框、列表项暴露成结构化节点，它照着读一遍，返回一段 JSON。
 
-**项目地址：**https://github.com/vercel-labs/agent-desktop
+**项目地址：** https://github.com/vercel-labs/agent-desktop
 
 ![agent-desktop 项目主视觉](https://raw.githubusercontent.com/vercel-labs/agent-desktop/main/assets/banner.png)
 

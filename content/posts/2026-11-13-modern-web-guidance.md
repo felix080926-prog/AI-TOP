@@ -23,7 +23,7 @@ Google 自己的评测把这层窗户纸捅破了：近 1000 次 A/B 跑分里�
 
 Modern Web Guidance 的源仓库是 GoogleChrome/modern-web-guidance-src。它本质上是一套 agent skill：把 Web 平台的最佳实践和浏览器兼容性数据（来自 Baseline）打包成一份份专家审核过的指南，在智能体动手写代码之前送进它的上下文窗口。智能体不再凭参数里的模糊记忆套模板，而是先查指南再落笔。指南内容、评估工具链和治理文档都在这个仓库里，最终打包成 modern-web-guidance 技能包对外发布。
 
-**项目地址：**https://github.com/GoogleChrome/modern-web-guidance-src
+**项目地址：** https://github.com/GoogleChrome/modern-web-guidance-src
 
 ![Modern Web Guidance 官方文档封面](https://developer.chrome.com/static/docs/modern-web-guidance/get-started/image/cover.png)
 

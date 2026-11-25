@@ -13,7 +13,7 @@ cover:
 
 有一类项目走的是另一条路：像 llama.cpp 之于大语言模型那样，把扩散模型的推理整个用纯 C/C++ 重写，最后只留一个可执行文件。stable-diffusion.cpp 是这条路线里目前最成熟的一个，GitHub 上 8 千多 Star，单日还在涨 374 星。
 
-**项目地址：**https://github.com/leejet/stable-diffusion.cpp
+**项目地址：** https://github.com/leejet/stable-diffusion.cpp
 
 ![stable-diffusion.cpp 项目](https://raw.githubusercontent.com/leejet/stable-diffusion.cpp/master/assets/logo.png)
 

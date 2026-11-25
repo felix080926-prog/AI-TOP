@@ -78,6 +78,7 @@ ShowToc: false
 - [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou) — Mac 刘海里的 AI 审批
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — Vercel Agent 浏览器
 - [feder-cr/AIHawk](https://github.com/feder-cr/AIHawk) — 语音操控浏览器
+- [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) — AI 浏览器自动化智能体
 - [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) — 腾讯 AI 浏览器技能
 - [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) — AI Agent 专属浏览器
 - [epiral/bb-browser](https://github.com/epiral/bb-browser) — AI 操控浏览器
@@ -239,6 +240,7 @@ ShowToc: false
 - [datawhalechina/deepagents-in-action](https://github.com/datawhalechina/deepagents-in-action) — Deep Agents 实战教程
 - [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) — AI 终身学习伙伴
 - [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) — Google 官方生成式 AI 示例库
+- [jingyaogong/minimind](https://github.com/jingyaogong/minimind) — 从零手写 64M 小模型全流程
 - [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — 从零手写大模型
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — AI 工程从零学起
 

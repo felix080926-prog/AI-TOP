@@ -13,7 +13,7 @@ cover:
 
 cheaper-inference/OmniRoute 就是冲着这个来的。它是一个免费开源的 AI 网关，把 375 家供应商、1400 多个模型收进同一个 OpenAI 兼容接口里，其中 150 多家带免费额度。只需要在本地起一个服务，把编辑器指过去，剩下的切换、兜底、省 token 这些事它自己干。
 
-**项目地址：**https://github.com/cheaper-inference/OmniRoute
+**项目地址：** https://github.com/cheaper-inference/OmniRoute
 
 ![OmniRoute 控制台主界面](https://raw.githubusercontent.com/cheaper-inference/OmniRoute/HEAD/docs/screenshots/MainOmniRoute.png)
 

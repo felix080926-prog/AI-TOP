@@ -13,7 +13,7 @@ AI Agent 从 demo 走进真实业务之后，麻烦的地方就变了。以前�
 
 OpenAI 把这一层单独抽出来，做成了一个开源库——openai-agents-python。它是 OpenAI 官方维护的 Agent 开发框架，前身是早期实验项目 Swarm，现在已经攒到 3 万多 Star，今天单日还在涨 799 星。
 
-**项目地址：**https://github.com/openai/openai-agents-python
+**项目地址：** https://github.com/openai/openai-agents-python
 
 ![Agents SDK 运行追踪界面](https://cdn.openai.com/API/docs/images/orchestration.png)
 
