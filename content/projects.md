@@ -144,6 +144,8 @@ ShowToc: false
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) — AI 求职助手
 - [activepieces/activepieces](https://github.com/activepieces/activepieces) — 开源版 Zapier，280+ 工具
 - [lightpanda-io/browser](https://github.com/lightpanda-io/browser) — 智能体专属无头浏览器
+- [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — 53 个 AI 营销技能包
+- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) — 多 Agent 会话管理器
 
 ## 本地部署 & 省钱
 
