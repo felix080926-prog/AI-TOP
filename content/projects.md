@@ -206,6 +206,7 @@ ShowToc: false
 - [moeru-ai/airi](https://github.com/moeru-ai/airi) — AI 虚拟伴侣
 - [xszyou/Fay](https://github.com/xszyou/Fay) — 数字人 Agent 框架
 - [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) — AI 数字人
+- [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) — 开源 AI 长视频切片工具
 
 ## 知识与工具
 
@@ -256,3 +257,4 @@ ShowToc: false
 - [blader/humanizer](https://github.com/blader/humanizer) — 去 AI 味的写作技能
 - [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) — AI Agent 独立审计
 - [comet-ml/opik](https://github.com/comet-ml/opik) — LLM 应用全链路追踪
+- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — 177 个科研 Agent 技能
