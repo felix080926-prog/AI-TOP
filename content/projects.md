@@ -66,6 +66,7 @@ ShowToc: false
 - [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — Google 官方 Gemini 技能库
 - [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect) — 聊天软件远程指挥 AI 编程助手
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) — 代码库索引，给 AI 省 Token
+- [Q00/ouroboros](https://github.com/Q00/ouroboros) — 先问清需求的 Agent OS
 
 ## AI Agent
 
@@ -180,6 +181,7 @@ ShowToc: false
 - [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) — 大模型省显存训练库
 - [alibaba/MNN](https://github.com/alibaba/MNN) — 阿里端侧推理引擎
 - [lyogavin/airllm](https://github.com/lyogavin/airllm) — 4GB 显卡跑大模型
+- [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) — 命令行调用 Mac 自带端侧模型
 
 ## 多模态创作
 
