@@ -182,6 +182,7 @@ ShowToc: false
 - [alibaba/MNN](https://github.com/alibaba/MNN) — 阿里端侧推理引擎
 - [lyogavin/airllm](https://github.com/lyogavin/airllm) — 4GB 显卡跑大模型
 - [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) — 命令行调用 Mac 自带端侧模型
+- [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) — DeepSeek 开源生产级推理引擎
 
 ## 多模态创作
 
@@ -260,3 +261,5 @@ ShowToc: false
 - [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) — AI Agent 独立审计
 - [comet-ml/opik](https://github.com/comet-ml/opik) — LLM 应用全链路追踪
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — 177 个科研 Agent 技能
+- [docling-project/docling](https://github.com/docling-project/docling) — IBM 文档结构化解析引擎
+- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) — 系统提示词档案馆
