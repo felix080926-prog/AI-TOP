@@ -1,5 +1,6 @@
 baseURL = "https://felix080926-prog.github.io/AI-TOP/"
-languageCode = "zh-cn"
+locale = "zh-cn"
+defaultContentLanguage = "zh-cn"
 title = "AI 开源雷达"
 theme = "PaperMod"
 buildFuture = true
