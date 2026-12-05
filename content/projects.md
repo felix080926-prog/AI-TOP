@@ -183,6 +183,7 @@ ShowToc: false
 - [lyogavin/airllm](https://github.com/lyogavin/airllm) — 4GB 显卡跑大模型
 - [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) — 命令行调用 Mac 自带端侧模型
 - [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) — DeepSeek 开源生产级推理引擎
+- [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) — 英伟达大模型推理引擎
 
 ## 多模态创作
 
