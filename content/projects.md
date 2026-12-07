@@ -67,6 +67,7 @@ ShowToc: false
 - [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect) — 聊天软件远程指挥 AI 编程助手
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) — 代码库索引，给 AI 省 Token
 - [Q00/ouroboros](https://github.com/Q00/ouroboros) — 先问清需求的 Agent OS
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) — AI 前端代码审查规则库（386 条）
 
 ## AI Agent
 
@@ -147,6 +148,7 @@ ShowToc: false
 - [lightpanda-io/browser](https://github.com/lightpanda-io/browser) — 智能体专属无头浏览器
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — 53 个 AI 营销技能包
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) — 多 Agent 会话管理器
+- [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — 用文件夹结构做 Agent 编排
 
 ## 本地部署 & 省钱
 
