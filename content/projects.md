@@ -68,6 +68,7 @@ ShowToc: false
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) — 代码库索引，给 AI 省 Token
 - [Q00/ouroboros](https://github.com/Q00/ouroboros) — 先问清需求的 Agent OS
 - [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) — AI 前端代码审查规则库（386 条）
+- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) — 旧安卓变 AI 编程副屏
 
 ## AI Agent
 
@@ -149,6 +150,7 @@ ShowToc: false
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — 53 个 AI 营销技能包
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) — 多 Agent 会话管理器
 - [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — 用文件夹结构做 Agent 编排
+- [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) — AI 智能体工作流持久执行框架
 
 ## 本地部署 & 省钱
 
