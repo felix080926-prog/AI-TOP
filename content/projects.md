@@ -188,6 +188,7 @@ ShowToc: false
 - [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) — 命令行调用 Mac 自带端侧模型
 - [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) — DeepSeek 开源生产级推理引擎
 - [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) — 英伟达大模型推理引擎
+- [yetone/magpie](https://github.com/yetone/magpie) — 本地 AI 网关，多订阅额度接力
 
 ## 多模态创作
 
@@ -268,3 +269,4 @@ ShowToc: false
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — 177 个科研 Agent 技能
 - [docling-project/docling](https://github.com/docling-project/docling) — IBM 文档结构化解析引擎
 - [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) — 系统提示词档案馆
+- [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) — 本地屏幕录制与工作流发现
