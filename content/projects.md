@@ -69,6 +69,7 @@ ShowToc: false
 - [Q00/ouroboros](https://github.com/Q00/ouroboros) — 先问清需求的 Agent OS
 - [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) — AI 前端代码审查规则库（386 条）
 - [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) — 旧安卓变 AI 编程副屏
+- [1jehuang/jcode](https://github.com/1jehuang/jcode) — 高性能编码智能体运行框架
 
 ## AI Agent
 
@@ -270,3 +271,4 @@ ShowToc: false
 - [docling-project/docling](https://github.com/docling-project/docling) — IBM 文档结构化解析引擎
 - [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) — 系统提示词档案馆
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) — 本地屏幕录制与工作流发现
+- [open-compass/opencompass](https://github.com/open-compass/opencompass) — 大模型评测平台（100+ 数据集）
