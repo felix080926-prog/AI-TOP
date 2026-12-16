@@ -152,6 +152,7 @@ ShowToc: false
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) — 多 Agent 会话管理器
 - [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — 用文件夹结构做 Agent 编排
 - [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) — AI 智能体工作流持久执行框架
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — macOS 语音 + 屏幕桌面智能体
 
 ## 本地部署 & 省钱
 
@@ -190,6 +191,7 @@ ShowToc: false
 - [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) — DeepSeek 开源生产级推理引擎
 - [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) — 英伟达大模型推理引擎
 - [yetone/magpie](https://github.com/yetone/magpie) — 本地 AI 网关，多订阅额度接力
+- [Niko1221/Strata](https://github.com/Niko1221/Strata) — 消费级显卡跑大模型的推理引擎
 
 ## 多模态创作
 
